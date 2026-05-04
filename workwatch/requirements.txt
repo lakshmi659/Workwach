@@ -1,0 +1,24 @@
+# =============================================================================
+# WorkWatch – Python Dependencies
+# =============================================================================
+# Install with:
+#   pip install -r requirements.txt
+# =============================================================================
+
+# GUI toolkit (included with CPython; listed for documentation purposes)
+# tkinter  ← built-in
+
+# Input device monitoring
+pynput==1.7.7
+
+# Password hashing
+bcrypt==4.1.2
+
+# Computer vision and webcam capture
+opencv-python==4.9.0.80
+
+# Google MediaPipe – facial landmark and iris detection
+mediapipe==0.10.14
+
+# Numerical computing (used by MediaPipe and geometry utilities)
+numpy==1.26.4

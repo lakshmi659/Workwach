@@ -1,0 +1,21 @@
+import os
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DATABASE_PATH = os.path.join(BASE_DIR, "data", "workwatch.db")
+LOG_DIR = os.path.join(BASE_DIR, "logs")
+REPORT_DIR = os.path.join(BASE_DIR, "reports")
+for _dir in (os.path.dirname(DATABASE_PATH), LOG_DIR, REPORT_DIR):
+    os.makedirs(_dir, exist_ok=True)
+PASSWORD_MIN_LENGTH = 6
+BCRYPT_ROUNDS = 12
+MOUSE_SAMPLE_INTERVAL = 5
+MOUSE_IDLE_THRESHOLD = 10
+KPM_WINDOW_SECONDS = 60
+CAMERA_INDEX = 0
+CAMERA_FPS = 10
+EAR_BLINK_THRESHOLD = 0.22
+EAR_CONSEC_FRAMES = 3
+PERCLOS_THRESHOLD = 0.80
+PERCLOS_WINDOW_SECONDS = 60
+HEAD_TILT_ANGLE_THRESHOLD = 20.0
+STARE_DURATION_THRESHOLD = 8.0
+INACTIVITY_TIMEOUT = 300
